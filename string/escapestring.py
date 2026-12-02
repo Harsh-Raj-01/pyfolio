@@ -1,0 +1,4 @@
+a = " HE IS A PROGRAMMER AS WELL AS \\CRICKETER \n " \
+"BUT NOT A \"GAMER\""
+
+print(a)
